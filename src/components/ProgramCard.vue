@@ -84,13 +84,16 @@ onMounted(async () => {
     display: flex;
     flex-direction: column;
     margin-top: 3rem;
-  }
-  .piece,
-  .composer,
-  .performers {
-    display: flex;
-    justify-content: center;
-    text-align: center;
+    .piece,
+    .composer,
+    .performers {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+    }
+    .composer {
+      white-space-collapse: preserve-spaces;
+    }
   }
 }
 </style>
