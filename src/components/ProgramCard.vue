@@ -1,7 +1,8 @@
 <template>
   <div class="program-wrapper">
     <div v-for="(entry, index) in props.program" :key="`${entry.eventId}-${index}`" class="program">
-      <span class="piece">{{ entry.piece }}</span>
+      <span class="piece" v-if="entry.youtube"><a :href="entry.youtube">{{ entry.piece }}</a></span>
+      <span class="piece" v-else>{{ entry.piece }}</span>
       <span class="composer">{{ entry.composer }}</span>
       <div class="performers">{{ entry.performers }}</div>
     </div>
@@ -61,6 +62,14 @@ onMounted(async () => {
   .piece {
     grid-area: 1 / 1 / 2 / 2;
     font-weight: 600;
+    a {
+      font-weight: 600;
+      color: var(--color-light-text);
+      text-decoration: underline;
+    }
+    a:hover {
+      background-color: transparent;
+    }
   }
   .composer {
     grid-area: 1 / 3 / 2 / 4;

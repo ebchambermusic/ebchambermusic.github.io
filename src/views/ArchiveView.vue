@@ -16,7 +16,7 @@
             <div :class="$style.accordion">
               <div class="event-details">
                 <div>{{ event.venue }}</div>
-                <div>Host: {{ event.host }}</div>
+                <!-- <div>Host: {{ event.host }}</div> -->
               </div>
               <div class="archive-program">
                 <ProgramCard :program="event.performances"/>
