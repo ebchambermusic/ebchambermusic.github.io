@@ -31,12 +31,12 @@
         "date": "February 20, 2027",
         "time": "3:30 PM",
         "venue": "St. Alban's Episcopal Church\n1501 Washington Avenue, Albany, CA 94706",
-        "status": "---",
-        "accepting": false,
-        "notes": "More details to be announced to the mailing list very soon!",
+        "status": "Performing slots are available.",
+        "accepting": true,
+        "notes": "We hope to see you there - <a href=\"\" target=\"_blank\">Eventbrite ticket reservation</a> (no admission!)\nPlease share this link with anyone who may be interested.",
         "host": "East Bay Chamber Music",
         "contact": "ebchambermusic@gmail.com",
-        "program": false
+        "program": true
       }
     ],
     "labels": {
@@ -60,6 +60,12 @@
         "piece": "String Quintet in C major, D. 956\nI. Allegro ma non troppo",
         "composer": "Franz Schubert",
         "performers": "Luke Terlaak Poot, violin\nAmy Gordon, violin\nAnne Nesbet, viola\nRuth Simon, cello\nRussell Vance, cello"
+      },
+      {
+        "eventId": "022027EB",
+        "piece": "Piano Quintet in F minor, Op. 34\nIII. Scherzo",
+        "composer": "Johannes Brahms",
+        "performers": "Heidi Raine, violin\nEva Woo, violin\nBlaine Devine, viola\nKenneth Peterson, cello\nKelley Yuan, piano"
       }
     ],
     "labels": {

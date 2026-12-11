@@ -12,7 +12,7 @@
       :class="{ status: key === 'status', notes: key === 'notes', venue: key === 'venue' }"
     >
       <span v-if="key === 'host'">{{ labels[key] }}: </span>
-      <span class="content">{{ field }}</span>
+      <span class="content" v-html="field"></span>
     </div>
   </div>
 </template>
@@ -104,13 +104,17 @@ onMounted(async () => {
 .status,
 .notes {
   font-style: italic;
-  .content {
+  content {
     font-weight: 400;
   }
 }
 .notes {
   font-size: 1rem;
   margin: 8px 0;
+}
+.content:deep(a) {
+  color: var(--color-light-text);
+  text-decoration: underline;
 }
 
 @media screen and (max-width: 600px) {
